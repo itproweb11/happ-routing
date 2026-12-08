@@ -10,7 +10,7 @@
 | **PROXY** (через VPN) | туннель | YouTube, Telegram, GitHub, Google Play, twitch-ads и весь остальной интернет |
 | **BLOCK** | блок | реклама (`category-ads`), телеметрия Windows (`win-spy`) |
 
-DNS: direct-трафик → Яндекс DoH (77.88.8.8), proxy-трафик → Google DoH (8.8.8.8). Для ЛК налоговой захардкожены IP (`DnsHosts`).
+DNS: direct-трафик → Яндекс DoH (77.88.8.8), proxy-трафик → DoH Digitale Gesellschaft (Швейцария, 185.95.218.42). Для ЛК налоговой захардкожены IP (`DnsHosts`).
 
 ## Структура репозитория
 
