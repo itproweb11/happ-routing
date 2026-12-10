@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geositeurl": "https://geosite.maxiproxy.net:8443/geosite.dat",
   "Geoipurl": "https://geoip.maxiproxy.net:8443/geoip.dat",
-  "LastUpdated": "1796839200",
+  "LastUpdated": "1796924364",
   "DnsHosts": {
     "dns.digitale-gesellschaft.ch": "185.95.218.42",
     "common.dot.dns.yandex.net": "77.88.8.8",
