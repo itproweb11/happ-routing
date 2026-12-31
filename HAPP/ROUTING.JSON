@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geositeurl": "https://geosite.maxiproxy.net:8443/geosite.dat",
   "Geoipurl": "https://geoip.maxiproxy.net:8443/geoip.dat",
-  "LastUpdated": "1798711626",
+  "LastUpdated": "1798713941",
   "DnsHosts": {
     "dns.google": "8.8.8.8",
     "common.dot.dns.yandex.net": "77.88.8.8",
@@ -122,7 +122,15 @@
     "geosite:youtube",
     "geosite:github",
     "geosite:telegram",
-    "geosite:twitch"
+    "geosite:twitch",
+    "geosite:whatsapp",
+    "domain:whatsapp.com",
+    "domain:whatsapp.net",
+    "domain:wa.me",
+    "domain:fbcdn.net",
+    "domain:fbsbx.com",
+    "domain:facebook.com",
+    "domain:facebook.net"
   ],
   "ProxyIp": [],
   "BlockSites": [
