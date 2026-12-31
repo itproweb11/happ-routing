@@ -149,7 +149,16 @@
 
     "geosite:github",
     "geosite:telegram",
-    "geosite:twitch"
+    "geosite:twitch",
+
+    "geosite:whatsapp",
+    "domain:whatsapp.com",
+    "domain:whatsapp.net",
+    "domain:wa.me",
+    "domain:fbcdn.net",
+    "domain:fbsbx.com",
+    "domain:facebook.com",
+    "domain:facebook.net"
   ],
 
   "ProxyIp": [],
